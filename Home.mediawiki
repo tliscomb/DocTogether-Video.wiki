@@ -1,0 +1,16 @@
+=DocTogether Video Conferencing Guide=
+
+Embed WebRTC video conferencing into a web application, works on all major browsers, including mobile browsers. 
+
+3 Easy steps to add video conferencing to your app, use our demo app as your guide [https://github.com/tliscomb/DocTogether-Video]
+
+#Get user ready for the meeting (client side)
+##Use [https://github.com/tliscomb/DocTogether-Video/blob/master/VideoEmbed/VideoEmbed/Scripts/DocTogetherVideo.js DocTogetherVideo.js]
+##Create a new instance
+##Call init
+#Get meeting room info (server side)
+##Client needs to call your server to have it request the conference room info
+##Request meeting room info from our APIs. [https://github.com/tliscomb/DocTogether-Video/blob/master/VideoEmbed/VideoEmbed/VideoService/VideoConferenceService.cs Example] (see GetConferenceInfo)
+##Return meeting room info to client
+#Start Meeting (client side)
+##Call connect and pass in meeting room info object
